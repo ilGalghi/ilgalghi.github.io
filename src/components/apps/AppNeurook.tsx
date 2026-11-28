@@ -10,7 +10,7 @@ import {
 const MONO = { fontFamily: 'Geist Mono, monospace' } as const;
 const SERIF = { fontFamily: '"Instrument Serif", serif' } as const;
 
-export const AppCaissaChess = () => {
+export const AppNeurook = () => {
   const { language } = useLanguage();
   const { isMobile } = useBreakpoint();
   const lang = language === 'IT' ? 'it' : 'en';
@@ -36,8 +36,8 @@ export const AppCaissaChess = () => {
     ctaKicker: lang === 'it' ? 'Porta la tua chiave' : 'Bring your own key',
     ctaTitle: lang === 'it' ? 'Il coach usa la tua chiave API di Google.' : 'Coach uses your Google API key.',
     ctaBody: lang === 'it'
-      ? 'Caissa Node non include una chiave condivisa. Crei gratis una chiave Gemini su Google AI Studio, la incolli una volta nelle Impostazioni e resta sul tuo dispositivo.'
-      : 'Caissa Node never ships a shared key. You create a free Gemini API key in Google AI Studio, paste it once in Settings, and it stays on your device.',
+      ? 'Neurook non include una chiave condivisa. Crei gratis una chiave Gemini su Google AI Studio, la incolli una volta nelle Impostazioni e resta sul tuo dispositivo.'
+      : 'Neurook never ships a shared key. You create a free Gemini API key in Google AI Studio, paste it once in Settings, and it stays on your device.',
     ctaButton: lang === 'it' ? 'Come ottenere una chiave API Google' : 'How to get a Google API key',
     stockfishNote: lang === 'it' ? 'Include Stockfish sotto licenza GPLv3.' : 'Includes Stockfish under GPLv3.',
     f: [
@@ -93,7 +93,7 @@ export const AppCaissaChess = () => {
               </h1>
               <p style={{ fontSize: isMobile ? 16 : 18, color: '#c0c0c8', maxWidth: 600, marginTop: 28, lineHeight: 1.55 }}>{t.desc}</p>
               <div style={{ display: 'flex', gap: 12, marginTop: 36, flexWrap: 'wrap' }}>
-                <LinkButton primary href="https://github.com/ilGalghi/Caissa-Node" accent={APP_ACCENT}>
+                <LinkButton primary href="https://github.com/ilGalghi/Neurook" accent={APP_ACCENT}>
                   {t.viewGithub}
                 </LinkButton>
               </div>
@@ -112,7 +112,7 @@ export const AppCaissaChess = () => {
             <div style={{ position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 40 }}>
               {!isMobile && (
                 <div style={{ opacity: 0.5, transform: 'scale(0.82)', transformOrigin: 'right center' }}>
-                  <DesktopWindow scale={0.75} title="caissa-node — Analysis">
+                  <DesktopWindow scale={0.75} title="neurook — Analysis">
                     <CaissaBoardMock scale={0.75} accent={APP_ACCENT} />
                   </DesktopWindow>
                 </div>
@@ -154,8 +154,8 @@ export const AppCaissaChess = () => {
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 24, overflowX: isMobile ? 'auto' : undefined }}>
             {[
-              { title: 'caissa-node — play', Mock: CaissaBoardMock },
-              { title: 'caissa-node — analysis', Mock: CaissaAnalysisMock },
+              { title: 'neurook — play', Mock: CaissaBoardMock },
+              { title: 'neurook — analysis', Mock: CaissaAnalysisMock },
             ].map(({ title, Mock }) => (
               <div key={title} style={{ padding: isMobile ? '24px 12px' : '40px 20px', display: 'flex', justifyContent: 'center', background: 'radial-gradient(ellipse at center, #101015 0%, transparent 70%)', border: '1px solid #1a1a20', borderRadius: 6, minWidth: isMobile ? 320 : undefined }}>
                 <DesktopWindow scale={isMobile ? 0.42 : 0.78} title={title}>
@@ -180,7 +180,7 @@ export const AppCaissaChess = () => {
               </p>
             </div>
             <Link
-              to="/app/caissachess/how-to-get-api-key"
+              to="/app/neurook/how-to-get-api-key"
               style={{
                 background: APP_ACCENT, border: 'none', color: '#0a0a0b',
                 fontFamily: 'Geist, sans-serif', fontSize: 14, fontWeight: 500,

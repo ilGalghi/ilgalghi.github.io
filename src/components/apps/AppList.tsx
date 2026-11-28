@@ -47,12 +47,12 @@ export const AppList = () => {
       route: '/app/lapiscalc', preview: 'phone-lapis',
     },
     {
-      id: 'caissa', name: 'Caissa Node',
+      id: 'caissa', name: 'Neurook',
       tag:   lang === 'it'
         ? 'Una moderna app di scacchi con un tutor AI sempre con te.'
         : 'A modern desktop chess app with an AI tutor in your pocket.',
       platform: 'Android · Desktop', stack: ['Electron', 'React'],
-      route: '/app/caissachess', preview: 'phone-caissa',
+      route: '/app/neurook', preview: 'phone-caissa',
     },
   ];
 
@@ -132,7 +132,7 @@ function AppCard({ app, index, t, isMobile }: {
                 transform: 'translate(-36%, -50%) scale(0.38)', transformOrigin: 'center',
                 opacity: 0.3, filter: 'grayscale(0.4)', pointerEvents: 'none',
               }}>
-                <DesktopWindow scale={1} title="caissa-node">
+                <DesktopWindow scale={1} title="neurook">
                   <CaissaBoardMock scale={1} accent={APP_ACCENT} />
                 </DesktopWindow>
               </div>

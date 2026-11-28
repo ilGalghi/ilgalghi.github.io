@@ -8,7 +8,7 @@ import type { CSSProperties } from 'react';
 const MONO = { fontFamily: 'Geist Mono, monospace' } as const;
 const SERIF = { fontFamily: '"Instrument Serif", serif' } as const;
 
-export const CaissaHowToApiKey = () => {
+export const NeurookHowToApiKey = () => {
   const { language } = useLanguage();
   const { isMobile } = useBreakpoint();
   const lang = language === 'IT' ? 'it' : 'en';
@@ -16,12 +16,12 @@ export const CaissaHowToApiKey = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
 
   const t = {
-    back: lang === 'it' ? 'Torna a Caissa Node' : 'Back to Caissa Node',
+    back: lang === 'it' ? 'Torna a Neurook' : 'Back to Neurook',
     kicker: lang === 'it' ? 'Configurazione · 5 minuti' : 'Setup · 5 minutes',
     title: lang === 'it' ? 'Ottenere una chiave API Google Gemini' : 'Get a Google Gemini API key',
     intro: lang === 'it'
-      ? 'Le funzioni di coaching e commento di Caissa Node usano Google Gemini. Crei gratis la tua chiave, la incolli nelle Impostazioni e resta sul tuo dispositivo — non la vediamo mai.'
-      : 'Caissa Node\'s coaching and commentary features are powered by Google Gemini. You create your own free key, paste it into Settings, and it stays on your device — we never see it or relay it.',
+      ? 'Le funzioni di coaching e commento di Neurook usano Google Gemini. Crei gratis la tua chiave, la incolli nelle Impostazioni e resta sul tuo dispositivo — non la vediamo mai.'
+      : 'Neurook\'s coaching and commentary features are powered by Google Gemini. You create your own free key, paste it into Settings, and it stays on your device — we never see it or relay it.',
     metaTime: lang === 'it' ? 'Tempo' : 'Time',
     metaTimeV: '~5 min',
     metaCost: lang === 'it' ? 'Costo' : 'Cost',
@@ -48,18 +48,18 @@ export const CaissaHowToApiKey = () => {
       ? 'La chiave è una stringa lunga che inizia con AIza. Copiala. Puoi tornare in questa pagina in qualsiasi momento, ma trattala come una password.'
       : 'The key is a long string that starts with AIza. Copy it to your clipboard. You can come back to this page any time to view it again, but treat it like a password.',
     s4example: lang === 'it' ? 'AIzaSy… (tienila segreta)' : 'AIzaSy… (keep this secret)',
-    s5t: lang === 'it' ? 'Incollala in Caissa Node' : 'Paste it into Caissa Node',
+    s5t: lang === 'it' ? 'Incollala in Neurook' : 'Paste it into Neurook',
     s5d: lang === 'it'
-      ? 'Apri Caissa Node, vai su Impostazioni → AI e incolla la chiave nel campo. Tocca Verifica. Un segno di spunta verde significa che sei pronto.'
-      : 'Open Caissa Node, go to Settings → AI, and paste the key into the API key field. Tap Verify. A green checkmark means you\'re ready — the coach, move explanations, and opening notes will light up.',
+      ? 'Apri Neurook, vai su Impostazioni → AI e incolla la chiave nel campo. Tocca Verifica. Un segno di spunta verde significa che sei pronto.'
+      : 'Open Neurook, go to Settings → AI, and paste the key into the API key field. Tap Verify. A green checkmark means you\'re ready — the coach, move explanations, and opening notes will light up.',
     safetyTitle: lang === 'it' ? 'Alcune note sulla sicurezza' : 'A few notes on safety',
     safety: [
       lang === 'it'
         ? 'La chiave è memorizzata nello storage sicuro del tuo dispositivo (Keychain / Keystore). Non lascia mai il dispositivo eccetto come parte di chiamate HTTPS dirette a Google.'
         : 'The key is stored in your device\'s secure storage (Keychain / Keystore). It never leaves your device except as part of direct HTTPS calls to Google.',
       lang === 'it'
-        ? 'Caissa Node non ha un server. Non c\'è account, niente telemetria, nessun proxy. Se elimini l\'app, la chiave sparisce.'
-        : 'Caissa Node doesn\'t have a server. There is no account, no telemetry, no proxy. If you delete the app, the key is gone.',
+        ? 'Neurook non ha un server. Non c\'è account, niente telemetria, nessun proxy. Se elimini l\'app, la chiave sparisce.'
+        : 'Neurook doesn\'t have a server. There is no account, no telemetry, no proxy. If you delete the app, the key is gone.',
       lang === 'it'
         ? 'Se sospetti che la chiave sia stata compromessa, revocala da AI Studio → API keys e creane una nuova. Ci vuole meno di un minuto.'
         : 'If you suspect the key was leaked, revoke it from AI Studio → API keys and create a new one. It takes under a minute.',
@@ -85,8 +85,8 @@ export const CaissaHowToApiKey = () => {
       {
         t: lang === 'it' ? 'Voglio ruotare la chiave' : 'I want to rotate the key',
         d: lang === 'it'
-          ? 'Crea prima una nuova chiave in AI Studio, incollala in Caissa Node, verifica, poi elimina la vecchia.'
-          : 'Create a new key in AI Studio first, paste it into Caissa Node, verify, then delete the old key from AI Studio.',
+          ? 'Crea prima una nuova chiave in AI Studio, incollala in Neurook, verifica, poi elimina la vecchia.'
+          : 'Create a new key in AI Studio first, paste it into Neurook, verify, then delete the old key from AI Studio.',
       },
     ],
     ctaOpen: lang === 'it' ? 'Apri Google AI Studio' : 'Open Google AI Studio',
@@ -107,7 +107,7 @@ export const CaissaHowToApiKey = () => {
 
         {/* Back */}
         <div style={{ paddingTop: 32 }}>
-          <Link to="/app/caissachess" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, ...MONO, fontSize: 12, color: '#6b6b73', textDecoration: 'none', letterSpacing: 0.5, marginBottom: 40 }}>
+          <Link to="/app/neurook" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, ...MONO, fontSize: 12, color: '#6b6b73', textDecoration: 'none', letterSpacing: 0.5, marginBottom: 40 }}>
             ← {t.back}
           </Link>
         </div>
@@ -268,7 +268,7 @@ function StepIllustration({ step }: { step: number }) {
       <div style={tabStyle}>Create API key</div>
       <div style={{ marginTop: 14, padding: 12, background: '#101015', border: '1px solid #1a1a20', borderRadius: 4 }}>
         <div style={{ ...tabStyle }}>PROJECT</div>
-        <div style={{ fontFamily: 'Geist, sans-serif', fontSize: 13, color: '#e8e8ea', marginTop: 4 }}>My Project • caissa</div>
+        <div style={{ fontFamily: 'Geist, sans-serif', fontSize: 13, color: '#e8e8ea', marginTop: 4 }}>My Project • neurook</div>
       </div>
       <div style={{ marginTop: 14, display: 'flex', gap: 8 }}>
         <div style={{ padding: '8px 14px', background: '#101015', border: '1px solid #1a1a20', borderRadius: 3, color: '#9a9aa4', fontFamily: 'Geist, sans-serif', fontSize: 11 }}>Cancel</div>

@@ -1,5 +1,5 @@
 
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
@@ -9,8 +9,8 @@ import { Skills } from './components/Skills';
 import { Contact } from './components/Contact';
 import { AppList } from './components/apps/AppList';
 import { AppLapisCalc } from './components/apps/AppLapisCalc';
-import { AppCaissaChess } from './components/apps/AppCaissaChess';
-import { CaissaHowToApiKey } from './components/apps/CaissaHowToApiKey';
+import { AppNeurook } from './components/apps/AppNeurook';
+import { NeurookHowToApiKey } from './components/apps/NeurookHowToApiKey';
 
 function MainSite() {
   return (
@@ -36,8 +36,11 @@ function App() {
           <Route path="/" element={<MainSite />} />
           <Route path="/app" element={<AppList />} />
           <Route path="/app/lapiscalc" element={<AppLapisCalc />} />
-          <Route path="/app/caissachess" element={<AppCaissaChess />} />
-          <Route path="/app/caissachess/how-to-get-api-key" element={<CaissaHowToApiKey />} />
+          <Route path="/app/neurook" element={<AppNeurook />} />
+          <Route path="/app/neurook/how-to-get-api-key" element={<NeurookHowToApiKey />} />
+          {/* Old app name (Caissa Node): links in installed app versions still point here */}
+          <Route path="/app/caissachess" element={<Navigate to="/app/neurook" replace />} />
+          <Route path="/app/caissachess/how-to-get-api-key" element={<Navigate to="/app/neurook/how-to-get-api-key" replace />} />
         </Routes>
       </Router>
     </div>
